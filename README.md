@@ -1,6 +1,6 @@
 # Tic Tac Toe
 
-A simple Tic Tac Toe game developed using C++ and OOP.
+A Tic Tac Toe game developed using C++ and Object-Oriented Programming (OOP).
 
 ## Features
 - Player vs Player.
@@ -8,6 +8,7 @@ A simple Tic Tac Toe game developed using C++ and OOP.
 - Three difficulty levels: Easy, Medium, Hard.
 - Minimax algorithm.
 - Score tracking.
+- Replay option.
 
 ## Team Members
 1. محمد مجدي عبدالوهاب علي
